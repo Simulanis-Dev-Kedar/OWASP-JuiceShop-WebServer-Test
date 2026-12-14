@@ -3,7 +3,7 @@ name: mcte-owasp-juiceshop-test
 hosts:
   - name: juiceshop
     base_box:
-      image: OWASP-JuiceShop-WebServer
+      image: OWASP-JuiceShop-WebServer-v1.1
       mgmt_user: ubuntu
     flavor: mcte.database
 
